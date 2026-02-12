@@ -1,0 +1,11 @@
+{
+  "high_risk_customers": 969,
+  "actual_churners_caught": 713,
+  "catch_rate": 0.830034924330617,
+  "retention_success_rate": 0.6,
+  "customers_saved": 427,
+  "revenue_saved": 512400.0,
+  "retention_cost": 48450.0,
+  "net_benefit": 463950.0,
+  "roi": 10.575851393188854
+}

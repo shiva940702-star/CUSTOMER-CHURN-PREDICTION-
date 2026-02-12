@@ -1,0 +1,4 @@
+Customer,Tenure,MonthlyCharges,Contract,ChurnProbability,RiskLevel
+High-Risk Profile,3,95.5,Month-to-month,0.9837345644222677,HIGH
+Medium-Risk Profile,18,65.25,Month-to-month,0.35688916303720364,MEDIUM
+Low-Risk Profile,60,105.5,Two year,0.418264181232224,MEDIUM
